@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "title": "Planning a reading list",
+  "messages": [
+    { "role": "user", "text": "Can you format a short reading list for a book club?" },
+    { "role": "assistant", "phase": "commentary", "text": "I’ll organize it by week." },
+    { "role": "assistant", "phase": "final_answer", "text": "### Reading plan\n\n| Week | Book |\n| --- | --- |\n| 1 | The Time Machine |\n| 2 | The Secret Garden |\n\n- Start with an opening question.\n- Reserve ten minutes to pick the next book.\n\n```text\nMeeting notes go here.\n```" }
+  ]
+}

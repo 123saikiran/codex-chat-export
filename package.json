@@ -1,0 +1,10 @@
+{
+  "name": "codex-chat-export",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Export local Codex chats to Markdown, HTML, plain text, or JSON.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "markdown-it": "^14.1.0" }
+}
